@@ -1,0 +1,187 @@
+1. örnek
+1 Başla.
+
+2 Toplam değişkenine başlangıç değeri olarak 0 ata. (Toplam←0)
+
+3 Sayi değişkenine başlangıç değeri olarak 1 ata. (Sayi←1)
+
+4 EĞER Sayi>1000 İSE GİT Adım 7.
+
+5 Toplam değişkeninin yeni değeri, mevcut Toplam değeri ile Sayi değişkeninin toplanmasıdır. (Toplam←Toplam+Sayi)
+
+6 Sayi değişkeninin değerini 1 artır. (Sayi←Sayi+1). GİT Adım 4.
+
+7 YAZ "1'den 1000'e kadar olan sayıların toplamı: ", Toplam değerini ekrana yazdır.
+
+8 Bitir.
+
+
+
+
+
+2. örnek
+1 Başla.
+
+2 OKU n1 (Kullanıcıdan bir sayı girmesini iste ve bu sayıyı n1 değişkenine ata).
+
+3 EĞER n1<0 İSE YAZ "Negatif bir sayının faktöriyeli hesaplanamaz" GİT Adım 10.
+
+4 EĞER n1=0 İSE YAZ "Sıfırın faktöriyeli 1'e eşittir" GİT Adım 10.
+
+5 sonuc değişkenine başlangıç değeri olarak 1 ata. (sonuc←1)
+
+6 sonuc değişkeninin yeni değeri, mevcut sonuc değeri ile n1 değişkeninin çarpımıdır. (sonuc←sonuc×n1)
+
+7 n1 değişkeninin değerini 1 azalt. (n1←n1−1)
+
+8 EĞER n1>1 İSE GİT Adım 6.
+
+9 YAZ sonuc değerini ekrana yazdır.
+
+10 Bitir.
+
+
+
+
+
+3. örnek
+
+1 Başla.
+
+2 OKU Indis (Kullanıcıdan serinin kaçıncı elemanının istendiğini gösteren sıra numarasını iste).
+
+3 EĞER Indis<0 İSE YAZ "Geçerli bir indisteğeri giriniz." GİT Adım 14.
+
+4 a değişkenine başlangıç değeri olarak 0 ata. (a←0) (Serinin 1. elemanı)
+
+5 b değişkenine başlangıç değeri olarak 1 ata. (b←1) (Serinin 2. elemanı)
+
+6 EĞER Indis=0 İSE YAZ "Fibonacci[0] = 0" GİT Adım 14.
+
+7 EĞER Indis=1 İSE YAZ "Fibonacci[1] = 1" GİT Adım 14.
+
+8 Sayac değişkenine başlangıç değeri olarak 2 ata. (Sayac←2) (Hesaplamaya 3. elemandan başlanacağı için)
+
+9 EĞER Sayac>Indis İSE GİT Adım 13.
+
+10 sonraki değişkenine a+b sonucunu ata. (sonraki←a+b) (Yeni elemanı hesapla)
+
+11 a değişkeninin yeni değeri b olsun. (a←b). b değişkeninin yeni değeri sonraki olsun. (b←sonraki) (Değişkenleri bir sonraki adıma kaydır)
+
+12 Sayac değişkeninin değerini 1 artır. (Sayac←Sayac+1). GİT Adım 9.
+
+13 YAZ Indis indisli Fibonacci elemanı: b.
+
+14 Bitir.
+
+
+4.örnek 
+
+1 Başla.
+
+2 OKU N (Kullanıcıdan yazdırılacak üst sınırı iste).
+
+3 i değişkenine başlangıç değeri olarak 1 ata. (i←1)
+
+4 EĞER i>N İSE GİT Adım 8.
+
+5 YAZ i değerini ekrana yazdır.
+
+6 i değişkeninin değerini 1 artır. (i←i+1).
+
+7 GİT Adım 4.
+
+8 Bitir.
+
+
+5.örnek 
+
+1 Başla.
+
+2 OKU N (Kullanıcıdan tek sayıların yazılacağı üst sınırı iste).
+
+3 TekSayi değişkenine başlangıç değeri olarak 1 ata. (TekSayi←1)
+
+4 EĞER TekSayi>N İSE GİT Adım 8.
+
+5 YAZ TekSayi değerini ekrana yazdır.
+
+6 TekSayi değişkeninin değerini 2 artır. (TekSayi←TekSayi+2). (Böylece bir sonraki tek sayıya geçeriz)
+
+7 GİT Adım 4. 
+
+8 Bitir.
+
+
+6.örnek 
+
+1 BASLA.
+
+2 Maksimum degiskenine baslangic degeri olarak -sonsuz ata. (Maksimum <- COK KUCUK BIR SAYI)
+
+3 OKU Girdi (Kullanicidan bir sayi girmesini iste).
+
+4 EGER Girdi = 0 ISE GIT Adim 8.
+
+5 EGER Girdi > Maksimum ISE Maksimum degiskeninin yeni degeri Girdi olsun. (Maksimum <- Girdi)
+
+6 GIT Adim 3.
+
+7 (Bu adima 0 girildiginde atlanmistir.)
+
+8 YAZ "Girilen en buyuk sayi: ", Maksimum degerini ekrana yazdir.
+
+10 BITIR.
+
+ 
+
+-- Fibonacci 
+
+
+1. Temel Kural (Tanım)
+Fibonacci dizisindeki her sayı, kendisinden hemen önceki iki sayının toplamı ile elde edilir.
+
+Başlangıç Değerleri: Dizi, genellikle F(0)=0 ve F(1)=1 olmak üzere ilk iki temel sayı ile başlatılır.
+
+Matematiksel Formül: Dizinin n indisindeki (sıra numarasındaki) elemanı bulmak için kullanılan genel formül şudur:
+
+F(n)=F(n−1)+F(n−2)(n>1 i 
+c
+¸
+​
+ in)
+2. Adım Adım Hesaplama Örneği
+Bu kuralı uygulayarak dizinin nasıl ilerlediğini görelim:
+
+İndis (n)	Değer (F(n))	Hesaplama
+0	0	Başlangıç
+1	1	Başlangıç
+2	1	F(2)=F(1)+F(0)=1+0
+3	2	F(3)=F(2)+F(1)=1+1
+4	3	F(4)=F(3)+F(2)=2+1
+5	5	F(5)=F(4)+F(3)=3+2
+…	…	…
+
+E-Tablolar'a aktar
+Dizinin ilerleyişi: 0,1,1,2,3,5,8,13,21,…
+
+3. Algoritma İçin Mantık Özeti
+Bir bilgisayar programının bir Fibonacci elemanını hesaplaması için izlediği temel mantık şöyledir:
+
+İki Değişken Tutma: Program, her zaman sadece son hesaplanan iki sayıyı (a ve b gibi) hafızasında tutar.
+
+Toplama: Yeni sayıyı (sonraki) bulmak için bu iki sayıyı (a + b) toplar.
+
+Kaydırma: Yeni bir sayı hesaplandıktan sonra, eski sayıları bir adım kaydırır:
+
+Eski a değeri atılır.
+
+Eski b değeri, yeni a değeri olur.
+
+Yeni hesaplanan sonraki değer, yeni b değeri olur.
+
+Bu işlem, kullanıcının istediği indise ulaşana kadar bir döngü içinde tekrarlanır.
+
+
+
+	
